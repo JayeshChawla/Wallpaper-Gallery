@@ -13,7 +13,6 @@ enum AppImages {
     static let loginCenter = "img_login_center"
     static let loginRight = "img_login_right"
 
-    /// SF Symbol names.
     enum Symbols {
         static let emptyGallery = "photo.on.rectangle.angled"
         static let error = "exclamationmark.triangle"

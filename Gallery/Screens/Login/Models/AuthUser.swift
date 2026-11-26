@@ -15,7 +15,6 @@ struct AuthUser: Codable, Equatable {
 }
 
 extension AuthUser {
-    /// Up to two initials from the name, e.g. "Abhi Sharma" → "AS".
     var initials: String {
         name
             .split(separator: Constants.nameSeparator)
